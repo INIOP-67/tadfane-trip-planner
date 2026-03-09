@@ -71,7 +71,7 @@ export default function HeroSection() {
                     transition={{ duration: 0.5, delay: 0.15, ease: 'easeOut' }}
                     className="section-subtitle mb-8"
                 >
-                    Laos South&nbsp;&nbsp;•&nbsp;&nbsp;มิถุนายน 2025
+                    Laos South&nbsp;&nbsp;•&nbsp;&nbsp;มิถุนายน 2026
                 </motion.div>
 
                 {/* Title */}
